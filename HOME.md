@@ -1,4 +1,4 @@
-CI/CD ハンズオンへようこそ！
+[CI/CD ハンズオン](https://qiita.com/hkusu/items/a74a42c46d91452d8268) へようこそ！
 
 このハンズオンでは、Android アプリのコードを題材に、GitHub Actions での CI/CD を体験して頂きます。
 
