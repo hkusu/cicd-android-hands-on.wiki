@@ -1,6 +1,3 @@
-> [!WARNING]  
-> ただいま鋭意作成中です
-
 CI/CD ハンズオンへようこそ！
 
 このハンズオンでは、Android アプリのコードを題材に、GitHub Actions での CI/CD を体験して頂きます。
